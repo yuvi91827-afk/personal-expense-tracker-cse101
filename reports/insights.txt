@@ -1,0 +1,57 @@
+PERSONAL EXPENSE TRACKER
+DATA ANALYSIS AND INSIGHTS REPORT
+=============================================
+
+1. DATA CLEANING SUMMARY
+Original records: 123
+Cleaned records: 123
+Missing cells found: 0
+Descriptions filled: 0
+Rows removed due to missing required fields: 0
+Invalid rows removed: 0
+Duplicate records removed: 0
+
+2. FINANCIAL SUMMARY
+Total Income: Rs. 991,306.00
+Total Expenses: Rs. 308,518.00
+Net Savings: Rs. 682,788.00
+
+3. EXPENSE STATISTICS
+Average Expense: Rs. 3,353.46
+Median Expense: Rs. 3,592.50
+Standard Deviation: Rs. 2,084.91
+Highest Expense: Rs. 6,994.00
+Top Spending Category: Food
+
+4. CATEGORY-WISE EXPENSES
+category
+Food             62557.0
+Entertainment    60376.0
+Health           37374.0
+Bills            36656.0
+Shopping         34954.0
+Education        32677.0
+Other            24670.0
+Travel           19254.0
+
+5. MONTHLY INCOME AND EXPENSE SUMMARY
+type     Expense    Income
+month                     
+2026-01  20730.0  104583.0
+2026-02  41501.0  113358.0
+2026-03  21870.0   98507.0
+2026-04  30967.0  149461.0
+2026-05  20683.0   24144.0
+2026-06  31623.0   32335.0
+2026-07  37936.0   60097.0
+2026-08  19897.0  155936.0
+2026-09  10471.0   16739.0
+2026-10  45722.0   74870.0
+2026-11  22520.0   90348.0
+2026-12   4598.0   70928.0
+
+6. KEY INSIGHTS
+The recorded income is greater than expenses.
+Food is the highest spending category.
+
+End of Report

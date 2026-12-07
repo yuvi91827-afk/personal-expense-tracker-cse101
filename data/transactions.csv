@@ -1,0 +1,125 @@
+transaction_id,type,amount,category,date,description
+TEST-E001,Expense,500.0,Food,2026-12-06,Lunch
+TEST-I001,Income,30000.0,Salary,2026-12-01,Monthly salary
+EXP0001,Expense,500.0,Shopping,2026-12-06,my first projrct
+DEMO0001,Income,16639.0,Salary,2026-11-24,Business earnings
+DEMO0002,Income,24144.0,Freelance,2026-05-06,Monthly salary
+DEMO0003,Income,42651.0,Salary,2026-10-07,Monthly salary
+DEMO0004,Income,29328.0,Salary,2026-01-16,Freelance project payment
+DEMO0005,Income,16739.0,Gift,2026-09-16,Gift received
+DEMO0006,Income,42493.0,Gift,2026-04-12,Freelance project payment
+DEMO0007,Income,33231.0,Gift,2026-08-18,Monthly salary
+DEMO0008,Income,37298.0,Investment,2026-03-23,Business earnings
+DEMO0009,Income,37059.0,Freelance,2026-03-21,Monthly salary
+DEMO0010,Income,21338.0,Investment,2026-02-17,Business earnings
+DEMO0011,Income,32335.0,Gift,2026-06-26,Monthly salary
+DEMO0012,Income,23180.0,Gift,2026-08-24,Investment returns
+DEMO0013,Income,34213.0,Gift,2026-02-10,Gift received
+DEMO0014,Income,27601.0,Gift,2026-07-05,Monthly salary
+DEMO0015,Income,33965.0,Freelance,2026-01-24,Monthly salary
+DEMO0016,Income,39911.0,Salary,2026-04-30,Business earnings
+DEMO0017,Income,25659.0,Business,2026-08-21,Business earnings
+DEMO0018,Income,32496.0,Freelance,2026-07-01,Monthly salary
+DEMO0019,Income,31043.0,Freelance,2026-11-08,Freelance project payment
+DEMO0020,Income,32691.0,Investment,2026-08-25,Gift received
+DEMO0021,Income,18665.0,Business,2026-04-23,Freelance project payment
+DEMO0022,Income,41290.0,Business,2026-01-17,Business earnings
+DEMO0023,Income,35622.0,Freelance,2026-02-03,Freelance project payment
+DEMO0024,Income,40928.0,Investment,2026-12-02,Investment returns
+DEMO0025,Income,24150.0,Business,2026-03-15,Freelance project payment
+DEMO0026,Income,32219.0,Gift,2026-10-15,Gift received
+DEMO0027,Income,41175.0,Gift,2026-08-08,Business earnings
+DEMO0028,Income,48392.0,Freelance,2026-04-23,Investment returns
+DEMO0029,Income,22185.0,Salary,2026-02-16,Freelance project payment
+DEMO0030,Income,42666.0,Freelance,2026-11-18,Gift received
+DEMO0031,Expense,3226.0,Bills,2026-02-02,Personal expenses
+DEMO0032,Expense,4632.0,Entertainment,2026-09-28,Food and groceries
+DEMO0033,Expense,6396.0,Entertainment,2026-02-28,Medical expenses
+DEMO0034,Expense,3661.0,Entertainment,2026-02-27,Online shopping
+DEMO0035,Expense,6015.0,Food,2026-08-21,Movie and entertainment
+DEMO0036,Expense,4258.0,Shopping,2026-09-14,Local transport
+DEMO0037,Expense,6994.0,Entertainment,2026-11-17,Study materials
+DEMO0038,Expense,6346.0,Health,2026-03-20,Online shopping
+DEMO0039,Expense,5006.0,Food,2026-10-04,Medical expenses
+DEMO0040,Expense,1016.0,Food,2026-09-08,Medical expenses
+DEMO0041,Expense,574.0,Education,2026-06-07,Study materials
+DEMO0042,Expense,801.0,Travel,2026-10-18,Personal expenses
+DEMO0043,Expense,1151.0,Shopping,2026-02-05,Personal expenses
+DEMO0044,Expense,2271.0,Shopping,2026-10-09,Monthly bills
+DEMO0045,Expense,5940.0,Education,2026-04-19,Movie and entertainment
+DEMO0046,Expense,3688.0,Health,2026-07-24,Personal expenses
+DEMO0047,Expense,1940.0,Education,2026-03-03,Local transport
+DEMO0048,Expense,4919.0,Food,2026-06-23,Study materials
+DEMO0049,Expense,158.0,Education,2026-10-29,Local transport
+DEMO0050,Expense,1975.0,Food,2026-11-20,Local transport
+DEMO0051,Expense,680.0,Health,2026-01-17,Study materials
+DEMO0052,Expense,1855.0,Other,2026-05-23,Online shopping
+DEMO0053,Expense,2090.0,Other,2026-10-20,Personal expenses
+DEMO0054,Expense,872.0,Education,2026-07-28,Local transport
+DEMO0055,Expense,3002.0,Bills,2026-12-04,Monthly bills
+DEMO0056,Expense,6072.0,Other,2026-07-30,Food and groceries
+DEMO0057,Expense,596.0,Travel,2026-12-01,Monthly bills
+DEMO0058,Expense,2136.0,Travel,2026-06-23,Study materials
+DEMO0059,Expense,1248.0,Other,2026-04-08,Monthly bills
+DEMO0060,Expense,3889.0,Entertainment,2026-04-04,Study materials
+DEMO0061,Expense,6719.0,Other,2026-02-08,Local transport
+DEMO0062,Expense,864.0,Food,2026-01-26,Study materials
+DEMO0063,Expense,4078.0,Bills,2026-03-27,Personal expenses
+DEMO0064,Expense,580.0,Bills,2026-04-20,Online shopping
+DEMO0065,Expense,3298.0,Food,2026-07-14,Movie and entertainment
+DEMO0066,Expense,3565.0,Entertainment,2026-08-21,Personal expenses
+DEMO0067,Expense,2530.0,Education,2026-03-21,Study materials
+DEMO0068,Expense,6227.0,Food,2026-01-30,Medical expenses
+DEMO0069,Expense,4885.0,Food,2026-01-30,Personal expenses
+DEMO0070,Expense,565.0,Shopping,2026-09-15,Local transport
+DEMO0071,Expense,4974.0,Travel,2026-04-06,Local transport
+DEMO0072,Expense,1082.0,Bills,2026-05-01,Study materials
+DEMO0073,Expense,5173.0,Food,2026-10-24,Local transport
+DEMO0074,Expense,2236.0,Health,2026-08-03,Study materials
+DEMO0075,Expense,2275.0,Education,2026-06-10,Monthly bills
+DEMO0076,Expense,3845.0,Entertainment,2026-03-09,Medical expenses
+DEMO0077,Expense,3854.0,Food,2026-02-07,Local transport
+DEMO0078,Expense,4244.0,Education,2026-02-07,Movie and entertainment
+DEMO0079,Expense,663.0,Health,2026-03-09,Study materials
+DEMO0080,Expense,1392.0,Entertainment,2026-07-09,Personal expenses
+DEMO0081,Expense,5110.0,Entertainment,2026-10-06,Food and groceries
+DEMO0082,Expense,5534.0,Entertainment,2026-10-11,Local transport
+DEMO0083,Expense,1045.0,Entertainment,2026-03-10,Local transport
+DEMO0084,Expense,2331.0,Shopping,2026-10-11,Movie and entertainment
+DEMO0085,Expense,5978.0,Education,2026-11-06,Medical expenses
+DEMO0086,Expense,4240.0,Entertainment,2026-04-15,Personal expenses
+DEMO0087,Expense,856.0,Food,2026-05-09,Monthly bills
+DEMO0088,Expense,129.0,Food,2026-05-22,Medical expenses
+DEMO0089,Expense,1423.0,Entertainment,2026-03-08,Personal expenses
+DEMO0090,Expense,4694.0,Bills,2026-10-10,Food and groceries
+DEMO0091,Expense,5760.0,Travel,2026-02-27,Online shopping
+DEMO0092,Expense,6937.0,Food,2026-10-07,Medical expenses
+DEMO0093,Expense,3620.0,Shopping,2026-10-26,Online shopping
+DEMO0094,Expense,3087.0,Entertainment,2026-01-22,Food and groceries
+DEMO0095,Expense,5687.0,Education,2026-07-03,Study materials
+DEMO0096,Expense,6490.0,Health,2026-02-22,Monthly bills
+DEMO0097,Expense,2039.0,Shopping,2026-11-14,Online shopping
+DEMO0098,Expense,303.0,Bills,2026-04-01,Online shopping
+DEMO0099,Expense,6671.0,Bills,2026-06-20,Study materials
+DEMO0100,Expense,6550.0,Shopping,2026-05-17,Local transport
+DEMO0101,Expense,3955.0,Food,2026-07-15,Study materials
+DEMO0102,Expense,2964.0,Other,2026-04-13,Movie and entertainment
+DEMO0103,Expense,293.0,Education,2026-04-27,Study materials
+DEMO0104,Expense,2382.0,Health,2026-07-24,Local transport
+DEMO0105,Expense,5355.0,Health,2026-05-23,Monthly bills
+DEMO0106,Expense,326.0,Health,2026-10-02,Local transport
+DEMO0107,Expense,4856.0,Shopping,2026-05-14,Movie and entertainment
+DEMO0108,Expense,4987.0,Travel,2026-01-20,Monthly bills
+DEMO0109,Expense,3674.0,Health,2026-06-26,Local transport
+DEMO0110,Expense,2186.0,Education,2026-07-17,Food and groceries
+DEMO0111,Expense,4359.0,Food,2026-08-12,Study materials
+DEMO0112,Expense,673.0,Bills,2026-07-06,Medical expenses
+DEMO0113,Expense,5534.0,Health,2026-11-16,Local transport
+DEMO0114,Expense,5563.0,Entertainment,2026-06-03,Monthly bills
+DEMO0115,Expense,5811.0,Bills,2026-06-17,Movie and entertainment
+DEMO0116,Expense,1671.0,Shopping,2026-10-11,Monthly bills
+DEMO0117,Expense,5142.0,Shopping,2026-07-14,Movie and entertainment
+DEMO0118,Expense,2589.0,Food,2026-07-27,Movie and entertainment
+DEMO0119,Expense,6536.0,Bills,2026-04-18,Medical expenses
+DEMO0120,Expense,3722.0,Other,2026-08-27,Study materials
+EXP0002,Expense,150.0,Other,2026-12-07,Screenshot demonstration
